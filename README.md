@@ -44,7 +44,7 @@ SQLite (proppilot.db)
 | Database | SQLite (default, via aiosqlite) — swappable for PostgreSQL/Supabase |
 | Auth | JWT-based auth |
 | Charts | Recharts |
-| Deployment | Vercel (frontend), Railway (backend) |
+| Deployment | Vercel (frontend), Render (backend) |
 
 ## 📁 Project Structure
 
@@ -231,7 +231,7 @@ npm run build
 vercel --prod
 ```
 
-### Backend (Railway)
+### Backend (Render)
 
 ```bash
 cd backend
